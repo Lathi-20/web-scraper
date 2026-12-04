@@ -8,7 +8,9 @@
  
  Project Name : Threat Intelligence web scraper
  
- Project Scope : Develop a Python-based tool to collect publicly accessible webpage and threat-feed content, extract potential Indicators of Compromise (IP addresses, domains, URLs, CVE IDs, and file hashes), generate JSON/CSV reports, and maintain scan history using SQLite. |# Threat Intelligence Scanner
+ Project Scope : Develop a Python-based tool to collect publicly accessible webpage and threat-feed content, extract potential Indicators of Compromise (IP addresses, domains, URLs, CVE IDs, and file hashes), generate JSON/CSV reports, and maintain scan history using SQLite.
+ 
+|# Threat Intelligence Scanner
 
 A Python-based cybersecurity tool that collects content from publicly accessible websites and threat intelligence feeds to extract potential Indicators of Compromise (IOCs).
 
