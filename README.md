@@ -10,7 +10,8 @@
  
  Project Scope : Develop a Python-based tool to collect publicly accessible webpage and threat-feed content, extract potential Indicators of Compromise (IP addresses, domains, URLs, CVE IDs, and file hashes), generate JSON/CSV reports, and maintain scan history using SQLite.
 
- 
+## Python Overview
+
 A Python-based cybersecurity tool that collects content from publicly accessible websites and threat intelligence feeds to extract potential Indicators of Compromise (IOCs).
 
 The scanner identifies IP addresses, domains, URLs, CVE identifiers, and file hashes. It generates JSON and CSV reports and stores scan summaries in an SQLite database.
